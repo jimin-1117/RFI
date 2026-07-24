@@ -1,0 +1,6 @@
+{
+  "name": "해외 RFI 대응 현황 분석 대시보드",
+  "description": "해외사업관리팀의 주간 해외 기술질의(RFI) 대응 현황 분석 및 자동 보고서 생성 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
